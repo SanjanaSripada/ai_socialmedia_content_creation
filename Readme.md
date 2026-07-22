@@ -1,6 +1,6 @@
-# 🚀 Automated Social Media Content Generation
+#  Automated Social Media Content Generation
 
-## 📌 Overview
+## Overview
 
 This project is an AI-powered social media automation workflow built using **n8n** and **Google Gemini AI**. It automatically generates engaging social media content from a user-provided topic or prompt, structures the output into predefined fields, and stores the generated content in Google Sheets for easy management and publishing.
 
@@ -8,7 +8,7 @@ The workflow eliminates repetitive manual content creation by leveraging AI and 
 
 ---
 
-## ✨ Features
+## Features
 
 - AI-powered content generation using Google Gemini.
 - Accepts user-defined prompts or topics.
@@ -19,7 +19,7 @@ The workflow eliminates repetitive manual content creation by leveraging AI and 
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **n8n**
 - **Google Gemini AI**
@@ -29,7 +29,7 @@ The workflow eliminates repetitive manual content creation by leveraging AI and 
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ai_socialmedia_content_creation/
@@ -71,7 +71,7 @@ git clone https://github.com/SanjanaSripada/ai_socialmedia_content_creation.git
 
 ---
 
-## 📸 Output
+## Output
 
 The **Output ss** folder contains screenshots demonstrating:
 
@@ -80,7 +80,7 @@ The **Output ss** folder contains screenshots demonstrating:
 
 ---
 
-## 🎯 Use Cases
+## Use Cases
 
 - Social Media Managers
 - Digital Marketing Teams
@@ -91,7 +91,7 @@ The **Output ss** folder contains screenshots demonstrating:
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Support for multiple social media platforms.
 - Image generation integration.
